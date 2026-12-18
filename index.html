@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>iPhone 18 Pro</title>
+<meta name="description" content="An unofficial interactive presentation of iPhone 18 Pro, Pro Max and Duo: colors, a 3D model and key specifications.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="iPhone 18 Pro">
+<meta property="og:description" content="An interactive presentation of iPhone 18 Pro, Pro Max and Duo.">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bgc"></div>
+<canvas id="c" aria-hidden="true"></canvas>
+<noscript><p style="position:relative;z-index:25;padding:5rem 8vw 0">The 3D presentation needs JavaScript.</p></noscript>
+
+<header class="nav">
+  <a class="logo" href="#top">iPhone 18</a>
+  <nav>
+    <a href="#pro">Pro</a>
+    <a href="#promax">Pro Max</a>
+    <a href="#duo">Duo</a>
+    <a href="#specs" data-i18n="nav_hl">Highlights</a>
+    <a href="#compare" data-i18n="nav_cmp">Compare</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="en">EN</button>
+    <button type="button" data-l="uk">УКР</button>
+    <button type="button" data-l="ru">РУС</button>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <video class="bg-video" src="videos/hero.mp4" poster="posters/hero.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true" disablepictureinpicture disableremoteplayback></video>
+  <div class="shade"></div>
+  <div class="hero-text">
+    <h1>iPhone 18 Pro</h1>
+    <p class="lead" data-i18n="hero_lead">Even more Pro.</p>
+    <a class="pill" href="#pro" data-i18n="hero_cta">Explore the models</a>
+  </div>
+  </section>
+
+<div id="models"></div>
+
+<template id="duo-intro">
+  <section class="intro" id="duo">
+    <h2>iPhone Duo</h2>
+    <p class="lead" data-i18n="duo_lead">The largest display of any iPhone. Foldable. Posable. And durable.</p>
+    <div class="reel">
+      <video data-src="videos/duo.mp4" poster="posters/duo.jpg" autoplay muted loop playsinline preload="none" aria-hidden="true" disablepictureinpicture disableremoteplayback></video>
+    </div>
+  </section>
+</template>
+
+<section class="specs" id="specs">
+  <h2 data-i18n="hl_title">Ultimate performance. Exceptional battery life.</h2>
+  <dl class="stats">
+    <div><dt>48MP</dt><dd data-i18n="s1d">Fusion main camera with variable aperture, ƒ/1.48 to ƒ/4.0</dd></div>
+    <div><dt>A20 Pro</dt><dd data-i18n="s2d">A new chip with a dual 16-core Neural Engine</dd></div>
+    <div><dt data-i18n="s3t">15 min</dt><dd data-i18n="s3d">Up to 50% charge with a compatible power adapter</dd></div>
+    <div><dt data-i18n="s4t">43 h</dt><dd data-i18n="s4d">Up to 43 hours of video playback</dd></div>
+  </dl>
+  <p class="notes" data-i18n="notes">Updated Dynamic Island. Ceramic Shield on the front and back.</p>
+</section>
+
+<section class="compare" id="compare">
+  <h2 data-i18n="cmp_title">Compare models.</h2>
+  <p class="sub" data-i18n="cmp_sub">Pro, Pro Max and Duo side by side.</p>
+  <div class="cmp-wrap"><table class="cmp" id="cmp"></table></div>
+  <p class="note" data-i18n="cmp_note">Specifications as listed on apple.com.</p>
+</section>
+
+<footer>
+  <p data-i18n="foot">An unofficial, fan-made interactive presentation of iPhone 18 Pro, iPhone 18 Pro Max and iPhone Duo. Not affiliated with or endorsed by Apple Inc. iPhone, Apple and Ceramic Shield are trademarks of Apple Inc. Specifications are taken from apple.com; battery life figures are Apple's own test results and may vary.</p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script src="script.js"></script>
+</body>
+</html>
