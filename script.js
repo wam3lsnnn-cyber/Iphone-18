@@ -89,9 +89,9 @@ const MODELS = [
   {
     id: "promax", n: "iPhone 18 Pro Max", W: 0.78, H: 1.62, k: 1, lens: 3, c: PRO_COLORS,
     L: {
-      en: { tag: "Pro Max", d: "The largest Pro display and the longest battery life: up to 29 hours without recharging.", chips: ["6.9″ Super Retina XDR", "Up to 29 h without recharging", "50% in about 15 minutes", "Camera Control"] },
-      uk: { tag: "Pro Max", d: "Найбільший дисплей Pro і найдовша робота від акумулятора: до 29 годин без підзарядки.", chips: ["Дисплей Super Retina XDR 6,9″", "До 29 год без підзарядки", "50% приблизно за 15 хвилин", "Camera Control"] },
-      ru: { tag: "Pro Max", d: "Самый большой дисплей Pro и самое долгое время работы от аккумулятора: до 29 часов без подзарядки.", chips: ["Дисплей Super Retina XDR 6,9″", "До 29 ч без подзарядки", "50% примерно за 15 минут", "Camera Control"] },
+      en: { tag: "Pro Max", d: "The largest Pro display and the longest battery life: up to 45 hours of video playback.", chips: ["6.9″ Super Retina XDR", "Up to 45 h video playback", "50% in about 15 minutes", "Camera Control"] },
+      uk: { tag: "Pro Max", d: "Найбільший дисплей Pro і найдовша робота від акумулятора: до 45 годин відтворення відео.", chips: ["Дисплей Super Retina XDR 6,9″", "До 45 год відтворення відео", "50% приблизно за 15 хвилин", "Camera Control"] },
+      ru: { tag: "Pro Max", d: "Самый большой дисплей Pro и самое долгое время работы от аккумулятора: до 45 часов воспроизведения видео.", chips: ["Дисплей Super Retina XDR 6,9″", "До 45 ч воспроизведения видео", "50% примерно за 15 минут", "Camera Control"] },
     },
   },
   {
@@ -154,6 +154,7 @@ const camPro = cell(["Pro Fusion 48MP system", "Main, Ultra Wide, Telephoto"], [
 const apPro = cell(["Variable aperture", "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0"], ["Змінна діафрагма", "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0"], ["Переменная диафрагма", "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0"]);
 const frontPro = cell(["Center Stage 18MP"], ["Center Stage 18 Мп"], ["Center Stage 18 Мп"]);
 const vidPro = cell(["Up to 43 h"], ["До 43 год"], ["До 43 ч"]);
+const vidProMax = cell(["Up to 45 h"], ["До 45 год"], ["До 45 ч"]);
 const chgPro = cell(["Up to 50% in about 15 min"], ["До 50% приблизно за 15 хв"], ["До 50% примерно за 15 мин"]);
 const buildPro = cell(["Forged unibody aluminum", "Ceramic Shield front and back"], ["Цільний кований алюміній", "Ceramic Shield спереду й ззаду"], ["Цельный кованый алюминий", "Ceramic Shield спереди и сзади"]);
 const CMP_ROWS = [
@@ -173,7 +174,7 @@ const CMP_ROWS = [
     cell(["Center Stage 12MP", "Under the display"], ["Center Stage 12 Мп", "Під дисплеєм"], ["Center Stage 12 Мп", "Под дисплеем"]),
   ] },
   { l: { en: "Video playback", uk: "Відтворення відео", ru: "Воспроизведение видео" }, c: [
-    vidPro, vidPro,
+    vidPro, vidProMax,
     cell(["Up to 31 h", "44 h on the outer display"], ["До 31 год", "44 год на зовнішньому дисплеї"], ["До 31 ч", "44 ч на внешнем дисплее"]),
   ] },
   { l: { en: "Fast charging", uk: "Швидке заряджання", ru: "Быстрая зарядка" }, c: [
