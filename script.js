@@ -257,7 +257,7 @@ applyLang();
 
 // video only plays while it is on screen
 // with reduced motion or data saver we don't autoplay, the poster stays
-const reduceMotion = false; // muted background videos always autoplay
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const videos = [...document.querySelectorAll("video")];
 const inView = (el) => {
   const r = el.getBoundingClientRect();
