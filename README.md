@@ -1,20 +1,33 @@
-# iPhone 18 — unofficial interactive presentation
+# TEST# iPhone 18 — концепт-презентация
 
-Run a local server from this folder with `npx serve .`, then open the URL it prints. This keeps relative video and poster paths working.
+Учебный проект для портфолио: страница о концептах iPhone 18 и iPhone Duo. Это не официальный сайт Apple и не описание подтверждённых характеристик устройств.
 
-- `index.html` — markup
-- `style.css` — all styles
-- `script.js` — languages (EN/UK/RU), comparison table, 3D phones (three.js r128), scroll logic, video handling
-- `videos/`, `posters/` — hero and Duo videos (muted, autoplay) and their poster images
+## Что есть на странице
 
-### Replace a video or poster
+- презентационные блоки для моделей;
+- видео и постеры;
+- переключение языков (EN / UK / RU);
+- сравнение моделей и 3D-сцены на Three.js.
 
-Keep the same filenames so the page can find the files:
+## Технологии
 
-- `videos/hero.mp4` and `posters/hero.jpg`
-- `videos/duo.mp4` and `posters/duo.jpg`
+HTML, CSS, JavaScript и Three.js.
 
-The Duo video loads when its section approaches the viewport. For videos hosted elsewhere, update the matching paths in `index.html`.
+## Как запустить локально
 
-three.js is loaded from cdnjs, the font from Google Fonts. Internet is needed for both.
-Fan-made concept, not affiliated with Apple. Check the source and usage rights for any third-party media before publishing.
+Открой папку проекта в терминале и запусти локальный сервер:
+
+```bash
+npx serve .
+```
+
+Открой адрес, который покажет команда. Через локальный сервер видео и относительные пути к файлам работают надёжнее, чем при открытии `index.html` напрямую. Для Three.js и шрифта проект загружает ресурсы из интернета.
+
+## Видео и постеры
+
+Файлы лежат в `videos/` и `posters/`. Если заменяешь ролики, оставь те же имена:
+
+- `videos/hero.mp4` и `posters/hero.jpg`;
+- `videos/duo.mp4` и `posters/duo.jpg`.
+
+Концепт не связан с Apple. Перед публикацией проверь права на сторонние изображения и видео.
