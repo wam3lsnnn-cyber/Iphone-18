@@ -1,11 +1,23 @@
-# iPhone 18 — unofficial interactive presentation
+iPhone 18 — концепт-презентация
 
-Open `index.html` in a browser (or serve the folder: `npx serve`).
+Учебный проект для портфолио. Я сделал страницу, посвящённую концепту iPhone 18 и iPhone Duo. Это не официальный сайт Apple и не описание подтверждённых характеристик устройств.
 
-- `index.html` — markup
-- `style.css` — all styles
-- `script.js` — languages (EN/UK/RU), comparison table, 3D phones (three.js r128), scroll logic, video handling
-- `videos/`, `posters/` — hero and Duo videos (muted, autoplay) and their first frames
+Что есть на странице
 
-three.js is loaded from cdnjs, the font from Google Fonts. Internet is needed for both.
-Fan-made concept, not affiliated with Apple. The videos and wording come from apple.com and belong to Apple.
+- презентационные блоки для моделей;
+- видео и постеры для них;
+- адаптация страницы под разные размеры экрана.
+
+Технологии
+
+HTML, CSS, JavaScript и Three.js.
+
+Как открыть локально
+Открыть папку проекта в VS Code и запусти её через Live Server. Можно также открыть `index.html` через другой локальный сервер.
+
+Файлы проекта
+
+- `index.html` — структура страницы;
+- `style.css` — оформление;
+- `script.js` — интерактивность;
+- `videos/` и `posters/` — видео и изображения-превью.
