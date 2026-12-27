@@ -9,6 +9,7 @@ try {
 const S = {
   en: {
     nav_hl: "Highlights", nav_cmp: "Compare",
+    menu: "Menu", close: "Close", cmp_scroll: "Swipe horizontally to compare all models.",
     hero_lead: "Even more Pro.", hero_cta: "Explore the models",
     duo_lead: "The largest display of any iPhone. Foldable. Posable. And durable.",
     more: "Details", less: "Less",
@@ -16,7 +17,7 @@ const S = {
     s1d: "Fusion main camera with variable aperture, ƒ/1.48 to ƒ/4.0",
     s2d: "A new chip with a dual 16-core Neural Engine",
     s3t: "15 min", s3d: "Up to 50% charge with a compatible power adapter",
-    s4t: "43 h", s4d: "Up to 43 hours of video playback",
+    s4t: "45 h", s4d: "Up to 45 hours of video playback on iPhone 18 Pro Max",
     notes: "Updated Dynamic Island. Ceramic Shield on the front and back.",
     cmp_title: "Compare models.", cmp_sub: "Pro, Pro Max and Duo side by side.",
     cmp_note: "Specifications as listed on apple.com. Battery life varies with use and settings.",
@@ -25,6 +26,7 @@ const S = {
   },
   uk: {
     nav_hl: "Головне", nav_cmp: "Порівняти",
+    menu: "Меню", close: "Закрити", cmp_scroll: "Гортайте таблицю вбік, щоб порівняти всі моделі.",
     hero_lead: "Ще більше Pro.", hero_cta: "Дослідити моделі",
     duo_lead: "Найбільший дисплей серед iPhone. Складайте. Виставляйте. Надійно.",
     more: "Докладніше", less: "Менше",
@@ -32,7 +34,7 @@ const S = {
     s1d: "Основна камера Fusion зі змінною діафрагмою, від ƒ/1.48 до ƒ/4.0",
     s2d: "Новий чип із подвійним 16-ядерним Neural Engine",
     s3t: "15 хв", s3d: "До 50% заряду із сумісним адаптером живлення",
-    s4t: "43 год", s4d: "До 43 годин відтворення відео",
+    s4t: "45 год", s4d: "До 45 годин відтворення відео на iPhone 18 Pro Max",
     notes: "Оновлений Dynamic Island. Ceramic Shield спереду й ззаду.",
     cmp_title: "Порівняйте моделі.", cmp_sub: "Pro, Pro Max і Duo поруч.",
     cmp_note: "Характеристики наведено за даними apple.com. Час роботи від акумулятора залежить від використання та налаштувань.",
@@ -41,6 +43,7 @@ const S = {
   },
   ru: {
     nav_hl: "Главное", nav_cmp: "Сравнить",
+    menu: "Меню", close: "Закрыть", cmp_scroll: "Прокручивайте таблицу вбок, чтобы сравнить все модели.",
     hero_lead: "Ещё больше Pro.", hero_cta: "Изучить модели",
     duo_lead: "Самый большой дисплей среди iPhone. Складывайте. Ставьте. Надёжно.",
     more: "Подробнее", less: "Меньше",
@@ -48,7 +51,7 @@ const S = {
     s1d: "Основная камера Fusion с переменной диафрагмой, от ƒ/1.48 до ƒ/4.0",
     s2d: "Новый чип с двойным 16-ядерным Neural Engine",
     s3t: "15 мин", s3d: "До 50% заряда с совместимым адаптером питания",
-    s4t: "43 ч", s4d: "До 43 часов воспроизведения видео",
+    s4t: "45 ч", s4d: "До 45 часов воспроизведения видео на iPhone 18 Pro Max",
     notes: "Обновлённый Dynamic Island. Ceramic Shield спереди и сзади.",
     cmp_title: "Сравните модели.", cmp_sub: "Pro, Pro Max и Duo рядом.",
     cmp_note: "Характеристики приведены по данным apple.com. Время работы от аккумулятора зависит от использования и настроек.",
@@ -60,7 +63,7 @@ const S = {
 // colour names and descriptions
 const CT = {
   burgundy: { en: ["Burgundy", "A deep, rich shade with a metallic sheen."], uk: ["Бордовий", "Глибокий насичений відтінок із металевим блиском."], ru: ["Бордовый", "Глубокий насыщенный оттенок с металлическим блеском."] },
-  arctic: { en: ["Arctic Ice", "A pure sky blue with a soft metallic glow."], uk: ["«Арктичний лід»", "Чистий небесно-блакитний із м’яким металевим сяйвом."], ru: ["«Арктический лёд»", "Чистый небесно-голубой с мягким металлическим сиянием."] },
+  glacier: { en: ["Glacier", "A cool blue with a soft metallic glow."], uk: ["Glacier", "Холодний блакитний відтінок із м’яким металевим сяйвом."], ru: ["Glacier", "Холодный голубой оттенок с мягким металлическим сиянием."] },
   silver: { en: ["Silver", "Classic, clean aluminum."], uk: ["Сріблястий", "Класичний чистий алюміній."], ru: ["Серебристый", "Классический чистый алюминий."] },
   black: { en: ["Black", "A deep, dark finish for a sharper look."], uk: ["Чорний", "Глибоке темне покриття для суворішого вигляду."], ru: ["Чёрный", "Глубокое тёмное покрытие для более строгого вида."] },
   starwhite: { en: ["Star White", "A light, soft white."], uk: ["«Біла зоря»", "Світлий м’який білий."], ru: ["«Белая заря»", "Светлый мягкий белый."] },
@@ -72,7 +75,7 @@ const cdesc = (c) => CT[c[0]][lang][1];
 // colours: [id, frame, back panel, (unused), page background, dark text?]
 const PRO_COLORS = [
   ["burgundy", "#6a2636", "#5c2231", "", "#3d1622"],
-  ["arctic", "#8db3e3", "#8db3e8", "", "#2f66b0"],
+  ["glacier", "#8db3e3", "#8db3e8", "", "#2f66b0"],
   ["silver", "#dcdedb", "#bfc2bd", "", "#4a5361"],
   ["black", "#2b2b2f", "#1e1e21", "", "#2b2d33"],
 ];
@@ -81,9 +84,9 @@ const MODELS = [
   {
     id: "pro", n: "iPhone 18 Pro", W: 0.72, H: 1.5, k: 1, lens: 3, c: PRO_COLORS,
     L: {
-      en: { tag: "Pro", d: "Unibody forged aluminum, Ceramic Shield on the front and back, and the Pro Fusion camera system with three 48MP cameras.", chips: ["6.3″ Super Retina XDR", "A20 Pro chip", "3 × 48MP cameras", "Up to 43 h video"] },
-      uk: { tag: "Pro", d: "Цільний кований алюмінієвий корпус, Ceramic Shield спереду й ззаду та система камер Pro Fusion з трьома камерами по 48 Мп.", chips: ["Дисплей Super Retina XDR 6,3″", "Чип A20 Pro", "3 камери по 48 Мп", "До 43 год відео"] },
-      ru: { tag: "Pro", d: "Цельный кованый алюминиевый корпус, Ceramic Shield спереди и сзади и система камер Pro Fusion с тремя камерами по 48 Мп.", chips: ["Дисплей Super Retina XDR 6,3″", "Чип A20 Pro", "3 камеры по 48 Мп", "До 43 ч видео"] },
+      en: { tag: "Pro", d: "Unibody forged aluminum, Ceramic Shield on the front and back, and the Pro Fusion camera system with three 48MP cameras.", chips: ["6.3″ Super Retina XDR", "A20 Pro chip", "3 × 48MP cameras", "Up to 36 h video"] },
+      uk: { tag: "Pro", d: "Цільний кований алюмінієвий корпус, Ceramic Shield спереду й ззаду та система камер Pro Fusion з трьома камерами по 48 Мп.", chips: ["Дисплей Super Retina XDR 6,3″", "Чип A20 Pro", "3 камери по 48 Мп", "До 36 год відео"] },
+      ru: { tag: "Pro", d: "Цельный кованый алюминиевый корпус, Ceramic Shield спереди и сзади и система камер Pro Fusion с тремя камерами по 48 Мп.", chips: ["Дисплей Super Retina XDR 6,3″", "Чип A20 Pro", "3 камеры по 48 Мп", "До 36 ч видео"] },
     },
   },
   {
@@ -113,7 +116,7 @@ MODELS.forEach((m) => {
   const s = document.createElement("section");
   s.className = "model";
   s.style.height = m.c.length * 85 + 140 + "vh";
-  s.innerHTML = `<div class="panel"><div class="model-text"><p class="eyebrow"></p><h2>${m.n}</h2><div class="more"><p class="desc"></p><ul class="facts"></ul></div><button class="more-btn" type="button" aria-expanded="false"></button><div class="color-row"><div class="swatches">${m.c.map((c, j) => `<button data-j="${j}" style="background:${c[1]}" aria-pressed="false"></button>`).join("")}</div><p class="color-name"></p></div><p class="color-desc"></p></div></div>`;
+  s.innerHTML = `<div class="panel"><div class="model-text"><p class="eyebrow"></p><h2>${m.n}</h2><div class="more"><p class="desc"></p><ul class="facts"></ul></div><button class="more-btn" type="button" aria-expanded="false"></button><div class="color-row"><div class="swatches">${m.c.map((c, j) => `<button data-j="${j}" style="--swatch:${c[1]}" aria-pressed="false"></button>`).join("")}</div><p class="color-name"></p></div><p class="color-desc"></p></div></div>`;
   const card = s.querySelector(".model-text"),
     moreBtn = s.querySelector(".more-btn");
   moreBtn.addEventListener("click", () => {
@@ -134,7 +137,7 @@ MODELS.forEach((m) => {
           span = r.height - innerHeight;
         scrollTo({
           top: r.top + scrollY + ((+b.dataset.j + 0.5) / m.c.length) * span,
-          behavior: "smooth",
+          behavior: reduceMotion ? "auto" : "smooth",
         });
       }),
   );
@@ -145,7 +148,7 @@ const cell = (en, uk, ru) => ({ en, uk, ru });
 const same = (v) => cell(v, v, v);
 const CMP_HEAD = [
   { n: "iPhone 18 Pro", u: "https://www.apple.com/ua/iphone-18-pro/" },
-  { n: "iPhone 18 Pro Max", u: "https://www.apple.com/ua/iphone-18-pro/" },
+  { n: "iPhone 18 Pro Max", u: "https://www.apple.com/ua/iphone/compare/?modelList=iphone-18-pro-max%2Ciphone-18-pro" },
   { n: "iPhone Duo", u: "https://www.apple.com/ua/iphone-duo/" },
 ];
 const dash = same(["—"]);
@@ -153,7 +156,7 @@ const chipA20 = cell(["A20 Pro", "7-core GPU with Neural Accelerators"], ["A20 P
 const camPro = cell(["Pro Fusion 48MP system", "Main, Ultra Wide, Telephoto"], ["Система Pro Fusion 48 Мп", "Основна, надширококутна, телефото"], ["Система Pro Fusion 48 Мп", "Основная, сверхширокоугольная, телефото"]);
 const apPro = cell(["Variable aperture", "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0"], ["Змінна діафрагма", "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0"], ["Переменная диафрагма", "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0"]);
 const frontPro = cell(["Center Stage 18MP"], ["Center Stage 18 Мп"], ["Center Stage 18 Мп"]);
-const vidPro = cell(["Up to 43 h"], ["До 43 год"], ["До 43 ч"]);
+const vidPro = cell(["Up to 36 h"], ["До 36 год"], ["До 36 ч"]);
 const vidProMax = cell(["Up to 45 h"], ["До 45 год"], ["До 45 ч"]);
 const chgPro = cell(["Up to 50% in about 15 min"], ["До 50% приблизно за 15 хв"], ["До 50% примерно за 15 мин"]);
 const buildPro = cell(["Forged unibody aluminum", "Ceramic Shield front and back"], ["Цільний кований алюміній", "Ceramic Shield спереду й ззаду"], ["Цельный кованый алюминий", "Ceramic Shield спереди и сзади"]);
@@ -186,7 +189,7 @@ const CMP_ROWS = [
     cell(["Titanium frame and hinge cover", "Ceramic Shield 2 on the outer display"], ["Титанова рамка та накладка шарніра", "Ceramic Shield 2 на зовнішньому дисплеї"], ["Титановая рамка и накладка шарнира", "Ceramic Shield 2 на внешнем дисплее"]),
   ] },
   { l: { en: "Colors", uk: "Кольори", ru: "Цвета" }, c: [
-    { dots: ["burgundy", "arctic", "silver", "black"] },
+    { dots: ["burgundy", "glacier", "silver", "black"] },
     null,
     { dots: ["starwhite", "nightsky"] },
   ] },
@@ -239,6 +242,8 @@ function fillCards() {
 function applyLang() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach((e) => (e.textContent = S[lang][e.dataset.i18n]));
+  const menuButton = document.querySelector(".nav-toggle");
+  if (menuButton) menuButton.textContent = document.querySelector(".nav").classList.contains("menu-open") ? S[lang].close : S[lang].menu;
   fillCards();
   renderCompare();
   document.querySelectorAll(".lang button").forEach((b) => b.classList.toggle("on", b.dataset.l === lang));
@@ -255,9 +260,29 @@ document.querySelectorAll(".lang button").forEach((b) =>
 );
 applyLang();
 
+// Compact navigation for small screens
+const nav = document.querySelector(".nav"),
+  navMenu = document.getElementById("site-nav"),
+  navToggle = document.querySelector(".nav-toggle");
+function setMenuOpen(open) {
+  nav.classList.toggle("menu-open", open);
+  navToggle.setAttribute("aria-expanded", String(open));
+  navToggle.textContent = open ? S[lang].close : S[lang].menu;
+}
+navToggle.addEventListener("click", () => setMenuOpen(!nav.classList.contains("menu-open")));
+navMenu.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => setMenuOpen(false)));
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && nav.classList.contains("menu-open")) {
+    setMenuOpen(false);
+    navToggle.focus();
+  }
+});
+addEventListener("resize", () => innerWidth > 760 && nav.classList.contains("menu-open") && setMenuOpen(false));
+
 // video only plays while it is on screen
 // with reduced motion or data saver we don't autoplay, the poster stays
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+let reduceMotion = reduceMotionQuery.matches;
 const videos = [...document.querySelectorAll("video")];
 const inView = (el) => {
   const r = el.getBoundingClientRect();
@@ -303,6 +328,26 @@ videos.forEach((v) => {
 document.addEventListener("visibilitychange", () => !document.hidden && videos.forEach((v) => v.paused && inView(v) && playVideo(v)));
 videos.forEach((v) => v.addEventListener("loadeddata", () => inView(v) && playVideo(v)));
 if (!reduceMotion) gestures.forEach((t) => addEventListener(t, unlockVideos, { passive: true }));
+function syncReducedMotion() {
+  reduceMotion = reduceMotionQuery.matches;
+  videos.forEach((v) => {
+    if (reduceMotion) {
+      v.pause();
+      v.removeAttribute("autoplay");
+      videoObserver.unobserve(v);
+    } else {
+      v.setAttribute("autoplay", "");
+      videoObserver.observe(v);
+      if (inView(v)) playVideo(v);
+    }
+  });
+  gestures.forEach((t) => {
+    if (reduceMotion) removeEventListener(t, unlockVideos);
+    else addEventListener(t, unlockVideos, { passive: true });
+  });
+}
+if (reduceMotionQuery.addEventListener) reduceMotionQuery.addEventListener("change", syncReducedMotion);
+else if (reduceMotionQuery.addListener) reduceMotionQuery.addListener(syncReducedMotion);
 const sections = [...document.querySelectorAll(".model")],
   bgLayer = document.getElementById("bgc");
 

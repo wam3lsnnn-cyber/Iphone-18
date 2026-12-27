@@ -21,13 +21,14 @@
 
 <header class="nav">
   <a class="logo" href="#top">iPhone 18</a>
-  <nav>
+  <nav id="site-nav" aria-label="Main navigation">
     <a href="#pro">Pro</a>
     <a href="#promax">Pro Max</a>
     <a href="#duo">Duo</a>
     <a href="#specs" data-i18n="nav_hl">Highlights</a>
     <a href="#compare" data-i18n="nav_cmp">Compare</a>
   </nav>
+  <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" data-i18n="menu">Menu</button>
   <div class="lang" role="group" aria-label="Language">
     <button type="button" data-l="en">EN</button>
     <button type="button" data-l="uk">УКР</button>
@@ -63,7 +64,7 @@
     <div><dt>48MP</dt><dd data-i18n="s1d">Fusion main camera with variable aperture, ƒ/1.48 to ƒ/4.0</dd></div>
     <div><dt>A20 Pro</dt><dd data-i18n="s2d">A new chip with a dual 16-core Neural Engine</dd></div>
     <div><dt data-i18n="s3t">15 min</dt><dd data-i18n="s3d">Up to 50% charge with a compatible power adapter</dd></div>
-    <div><dt data-i18n="s4t">43 h</dt><dd data-i18n="s4d">Up to 43 hours of video playback</dd></div>
+    <div><dt data-i18n="s4t">45 h</dt><dd data-i18n="s4d">Up to 45 hours of video playback on iPhone 18 Pro Max</dd></div>
   </dl>
   <p class="notes" data-i18n="notes">Updated Dynamic Island. Ceramic Shield on the front and back.</p>
 </section>
@@ -71,7 +72,8 @@
 <section class="compare" id="compare">
   <h2 data-i18n="cmp_title">Compare models.</h2>
   <p class="sub" data-i18n="cmp_sub">Pro, Pro Max and Duo side by side.</p>
-  <div class="cmp-wrap"><table class="cmp" id="cmp"></table></div>
+  <p class="cmp-hint" data-i18n="cmp_scroll">Swipe horizontally to compare all models.</p>
+  <div class="cmp-wrap" role="region" aria-label="Scrollable model comparison" tabindex="0"><table class="cmp" id="cmp"></table></div>
   <p class="note" data-i18n="cmp_note">Specifications as listed on apple.com.</p>
 </section>
 
